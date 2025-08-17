@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 const newsSchema = new mongoose.Schema({
   source: {
     id: String,
-    name: String
+    name: String,
   },
   author: String,
   title: String,
